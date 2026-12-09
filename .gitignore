@@ -1,0 +1,51 @@
+# ===== Flutter / Dart =====
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/*
+!.vscode/extensions.json
+coverage/
+
+# Windows ビルド成果物
+app/windows/flutter/ephemeral/
+*.msix
+*.exe
+*.dll
+*.pdb
+
+# 生成コード（必要に応じてコミット対象に変更）
+# *.g.dart
+# *.freezed.dart
+
+# ===== 秘密情報（絶対にコミットしない） =====
+.env
+.env.*
+!.env.example
+**/secrets.json
+**/dart_defines*.json
+!**/dart_defines.example.json
+client_secret*.json
+*.keystore
+*.pem
+
+# ===== Supabase =====
+backend/supabase/.branches/
+backend/supabase/.temp/
+backend/supabase/.env
+
+# ===== Node（MCP サーバー等） =====
+node_modules/
+dist/
+
+# ===== OS / エディタ =====
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+*.tmp
